@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 3000;
 
 // Middleware
 app.use(cors({
-    origin: ['http://localhost:3000', 'https://learndepthplatform.onrender.com', /\.netlify\.app$/],
+    origin: ['http://localhost:3000', 'https://learndepthplatform.onrender.com'],
     methods: ['GET', 'POST'],
     credentials: true
 }));
