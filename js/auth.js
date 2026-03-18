@@ -1,9 +1,7 @@
 // Authentication JavaScript for LearnDepth
 
 // API Base URL
-const API_URL = window.location.hostname === 'localhost' 
-    ? 'http://localhost:3000/api' 
-    : 'https://learndepthplatform.onrender.com/api';
+const API_URL = window.location.origin + '/api';
 
 // Sign Up Form Handler
 if (document.getElementById('signupForm')) {
