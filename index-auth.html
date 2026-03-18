@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnDepth - Authentication System Index</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .header-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+        }
+        .section-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .page-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px 0;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .page-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        .doc-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .feature-box {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .icon-large {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .badge-custom {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 5px;
+        }
+        h1 { color: #667eea; }
+        h2 { color: #764ba2; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Header -->
+        <div class="header-card">
+            <div class="icon-large">
+                <i class="fas fa-graduation-cap" style="color: #667eea;"></i>
+            </div>
+            <h1>LearnDepth Authentication System</h1>
+            <p class="lead">Complete User Authentication with Login & Signup</p>
+            <div class="mt-3">
+                <span class="badge-custom">✅ Fully Functional</span>
+                <span class="badge-custom">🔒 Secure</span>
+                <span class="badge-custom">📱 Responsive</span>
+                <span class="badge-custom">🚀 Ready to Use</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Main Pages -->
+            <div class="col-md-6">
+                <div class="section-card">
+                    <h2><i class="fas fa-browser text-primary"></i> Main Pages</h2>
+                    
+                    <a href="START_HERE.html" class="text-decoration-none">
+                        <div class="page-card">
+                            <h5><i class="fas fa-play-circle"></i> START HERE</h5>
+                            <p class="mb-0">Begin your journey - Main entry point</p>
+                        </div>
+                    </a>
+
+                    <a href="setup-guide.html" class="text-decoration-none">
+                        <div class="page-card">
+                            <h5><i class="fas fa-book-open"></i> Setup Guide</h5>
+                            <p class="mb-0">Visual step-by-step setup instructions</p>
+                        </div>
+                    </a>
+
+                    <a href="test.html" class="text-decoration-none">
+                        <div class="page-card">
+                            <h5><i class="fas fa-vial"></i> Test System</h5>
+                            <p class="mb-0">Check if everything is working</p>
+                        </div>
+                    </a>
+
+                    <a href="flow-diagram.html" class="text-decoration-none">
+                        <div class="page-card">
+                            <h5><i class="fas fa-project-diagram"></i> Flow Diagram</h5>
+                            <p class="mb-0">See how the system works</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Authentication Pages -->
+            <div class="col-md-6">
+                <div class="section-card">
+                    <h2><i class="fas fa-user-lock text-success"></i> Authentication</h2>
+                    
+                    <a href="signup.html" class="text-decoration-none">
+                        <div class="page-card" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                            <h5><i class="fas fa-user-plus"></i> Sign Up</h5>
+                            <p class="mb-0">Create a new account</p>
+                        </div>
+                    </a>
+
+                    <a href="login.html" class="text-decoration-none">
+                        <div class="page-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <h5><i class="fas fa-sign-in-alt"></i> Login</h5>
+                            <p class="mb-0">Access your account</p>
+                        </div>
+                    </a>
+
+                    <a href="dashboard.html" class="text-decoration-none">
+                        <div class="page-card" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <h5><i class="fas fa-tachometer-alt"></i> Dashboard</h5>
+                            <p class="mb-0">User dashboard (after login)</p>
+                        </div>
+                    </a>
+
+                    <a href="index.html" class="text-decoration-none">
+                        <div class="page-card" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <h5><i class="fas fa-home"></i> Main Website</h5>
+                            <p class="mb-0">Original LearnDepth website</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documentation -->
+        <div class="section-card">
+            <h2><i class="fas fa-file-alt text-info"></i> Documentation</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="doc-card">
+                        <h6><i class="fas fa-rocket"></i> INSTRUCTIONS.md</h6>
+                        <small>Complete setup instructions</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="doc-card">
+                        <h6><i class="fas fa-bolt"></i> QUICKSTART.md</h6>
+                        <small>Quick reference guide</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="doc-card">
+                        <h6><i class="fas fa-book"></i> README_AUTH.md</h6>
+                        <small>Full documentation</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="doc-card">
+                        <h6><i class="fas fa-list"></i> SUMMARY.md</h6>
+                        <small>Complete feature list</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="section-card">
+            <h2><i class="fas fa-star text-warning"></i> Features</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <i class="fas fa-user-plus fa-2x text-success"></i>
+                        <h6 class="mt-2">User Registration</h6>
+                        <small>Create accounts with validation</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <i class="fas fa-lock fa-2x text-danger"></i>
+                        <h6 class="mt-2">Secure Login</h6>
+                        <small>Password encryption with bcrypt</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <i class="fas fa-database fa-2x text-primary"></i>
+                        <h6 class="mt-2">SQLite Database</h6>
+                        <small>Persistent data storage</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-box">
+                        <i class="fas fa-shield-alt fa-2x text-info"></i>
+                        <h6 class="mt-2">Session Management</h6>
+                        <small>Secure user sessions</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Start -->
+        <div class="section-card">
+            <h2><i class="fas fa-rocket text-danger"></i> Quick Start</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <div class="icon-large text-primary">1</div>
+                        <h5>Install Dependencies</h5>
+                        <code>npm install</code>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <div class="icon-large text-success">2</div>
+                        <h5>Start Server</h5>
+                        <code>npm start</code>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <div class="icon-large text-info">3</div>
+                        <h5>Open Browser</h5>
+                        <code>localhost:3000</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology Stack -->
+        <div class="section-card">
+            <h2><i class="fas fa-code text-success"></i> Technology Stack</h2>
+            <div class="text-center">
+                <span class="badge bg-primary m-1 p-2">Node.js</span>
+                <span class="badge bg-success m-1 p-2">Express.js</span>
+                <span class="badge bg-info m-1 p-2">SQLite3</span>
+                <span class="badge bg-warning m-1 p-2">bcryptjs</span>
+                <span class="badge bg-danger m-1 p-2">Bootstrap 5</span>
+                <span class="badge bg-secondary m-1 p-2">JavaScript ES6</span>
+                <span class="badge bg-dark m-1 p-2">HTML5</span>
+                <span class="badge bg-primary m-1 p-2">CSS3</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="section-card text-center">
+            <h3>🎉 Everything is Ready!</h3>
+            <p class="lead">Choose where you want to start:</p>
+            <div class="mt-4">
+                <a href="START_HERE.html" class="btn btn-primary btn-lg m-2">
+                    <i class="fas fa-play"></i> Start Here
+                </a>
+                <a href="setup-guide.html" class="btn btn-info btn-lg m-2">
+                    <i class="fas fa-book"></i> Setup Guide
+                </a>
+                <a href="test.html" class="btn btn-warning btn-lg m-2">
+                    <i class="fas fa-vial"></i> Test System
+                </a>
+                <a href="signup.html" class="btn btn-success btn-lg m-2">
+                    <i class="fas fa-user-plus"></i> Sign Up
+                </a>
+            </div>
+            <div class="mt-4">
+                <small class="text-muted">
+                    Made with ❤️ for LearnDepth E-Learning Platform
+                </small>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LearnDepth</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-body text-center p-5">
+                        <h1 class="mb-4">Welcome to LearnDepth!</h1>
+                        <div id="userInfo">
+                            <p class="lead">Loading user information...</p>
+                        </div>
+                        <button class="btn btn-primary mt-3" onclick="window.location.href='index.html'">Go to Home</button>
+                        <button class="btn btn-danger mt-3" onclick="logout()">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Check if user is logged in
+        const user = JSON.parse(localStorage.getItem('user'));
+        const isLoggedIn = localStorage.getItem('isLoggedIn');
+
+        if (!isLoggedIn || !user) {
+            window.location.href = 'login.html';
+        } else {
+            document.getElementById('userInfo').innerHTML = `
+                <h3>Hello, ${user.username}!</h3>
+                <p class="text-muted">${user.email}</p>
+                <p class="mt-3">You are successfully logged in to your LearnDepth account.</p>
+            `;
+        }
+
+        function logout() {
+            localStorage.removeItem('user');
+            localStorage.removeItem('isLoggedIn');
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>
