@@ -1,26 +1,12 @@
 // Course data mapping for accurate filtering
 const courseData = {
-    'HTML Course for Beginners': { category: 'Web Development', level: 'Beginner', price: 0 },
-    'Front End Development-CSS': { category: 'Web Development', level: 'Beginner', price: 199 },
-    'Introduction to JavaScript': { category: 'Web Development', level: 'Beginner', price: 0 },
-    'Python Programming': { category: 'Programming', level: 'Beginner', price: 299 },
-    'SQL for Data Science': { category: 'Data Science', level: 'Intermediate', price: 0 },
-    'ChatGPT for Beginners': { category: 'AI', level: 'Beginner', price: 0 },
-    'AWS for Beginners': { category: 'Cloud Computing', level: 'Beginner', price: 0 },
-    'Microsoft Azure Essentials': { category: 'Cloud Computing', level: 'Intermediate', price: 149 },
-    'Introduction to MS Excel': { category: 'Business', level: 'Beginner', price: 0 },
-    'Statistics For Data Science': { category: 'Data Science', level: 'Intermediate', price: 299 },
+    'AI & Machine Learning': { category: 'AI', level: 'Intermediate', price: 0 },
     'Java Programming': { category: 'Programming', level: 'Beginner', price: 0 },
-    'C for Beginners': { category: 'Programming', level: 'Beginner', price: 0 },
-    'React JS Masterclass': { category: 'Web Development', level: 'Intermediate', price: 399 },
-    'Node.js Fundamentals': { category: 'Web Development', level: 'Beginner', price: 0 },
-    'Docker & Kubernetes Basics': { category: 'Cloud Computing', level: 'Intermediate', price: 0 },
-    'Cyber Security Essentials': { category: 'Cyber Security', level: 'Advanced', price: 499 },
-    'MongoDB Database Design': { category: 'Database', level: 'Beginner', price: 0 },
-    'Machine Learning with Python': { category: 'AI', level: 'Advanced', price: 599 },
-    'Digital Marketing Fundamentals': { category: 'Marketing', level: 'Beginner', price: 0 },
-    'Blockchain Technology Basics': { category: 'Blockchain', level: 'Intermediate', price: 0 }
+    'Python Programming': { category: 'Programming', level: 'Beginner', price: 0 },
+    'Web Development': { category: 'Web Development', level: 'Beginner', price: 0 },
+    'App Development': { category: 'App Development', level: 'Intermediate', price: 0 }
 };
+
 
 // Initialize course cards with proper data attributes
 function initializeCourses() {
